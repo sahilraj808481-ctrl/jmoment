@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff8f3" />
+  <meta name="description" content="Make a little moment someone will remember. Create a personal birthday surprise with Moments." />
+  <title>Moments — Make every moment unforgettable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="motion.css" />
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> A little joy, made with love by <span class="author-signature">Sahil Raj</span> <span aria-hidden="true">♡</span> <span class="sparkle">✦</span></div>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Moments home"><span class="brand-mark">J</span><span>moments<span class="brand-dot">.</span></span></a>
+      <div class="nav-links"><a href="#categories">Explore</a><a href="#how-it-works">How it works</a><button class="text-button motion-toggle" id="motionToggle" type="button" aria-pressed="true">Motion on · pause</button><button class="text-button" id="myCreations">My creations <span class="count" id="creationCount">0</span></button></div>
+      <button class="button button-small button-dark" data-start>Make a surprise <span>↗</span></button>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-icon">✿</span> MADE WITH A LITTLE MORE HEART</div>
+        <h1>Make every moment<br><em>unforgettable.</em></h1>
+        <p class="hero-lead">Turn your favorite memories and words into a lovely little surprise they'll want to open again and again.</p>
+        <div class="hero-actions"><button class="button button-primary" data-start>Create a surprise <span>→</span></button><a class="play-link" href="#how-it-works"><span class="play-icon">▶</span> See how it works</a></div>
+        <div class="social-proof"><div class="avatar-stack"><span>🧑🏽</span><span>👩🏻</span><span>👨🏾</span><span>👩🏾</span></div><span><b>A small surprise goes a long way.</b><br>Made for your favorite people</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a birthday card, cake and flowers">
+        <div class="art-blob"></div><span class="float-star star-one">✦</span><span class="float-star star-two">✧</span><span class="float-heart">♥</span>
+        <div class="note-card"><div class="note-top"><span>for someone lovely</span><span>✿</span></div><div class="note-illustration"><div class="tiny-flower">✿</div><div class="cake"><div class="candle">♨</div><div class="icing"></div><div class="cake-layer"></div><div class="cake-base"></div></div><div class="tiny-flower second">✿</div></div><div class="note-message">You make life<br><em>a little sweeter.</em></div><div class="note-footer">with love, always <span>♡</span></div></div>
+        <div class="art-tag tag-top">A little note, just for you <span>💌</span></div><div class="art-tag tag-bottom"><span>✦</span> Made with love</div>
+      </div>
+    </section>
+    <section class="category-section section-pad" id="categories"><div class="container"><div class="section-heading"><div><div class="eyebrow">PICK YOUR MOMENT</div><h2>A little something for <em>every feeling.</em></h2></div><a class="arrow-link" href="#categories">Browse all <span>↗</span></a></div>
+      <div class="category-grid">
+        <button class="category-card birthday" data-category="birthday"><span class="card-art">🎂<i>✦</i></span><span class="card-title">Birthday magic</span><span class="card-meta">Cake, candles & happy tears <b>↗</b></span></button>
+        <button class="category-card love" data-category="love"><span class="card-art">💌<i>♥</i></span><span class="card-title">Just for love</span><span class="card-meta">Say the things you feel <b>↗</b></span></button>
+        <button class="category-card friend" data-category="friend"><span class="card-art">📸<i>✿</i></span><span class="card-title">Best friend energy</span><span class="card-meta">A scrapbook of your chaos <b>↗</b></span></button>
+        <button class="category-card justbecause" data-category="justbecause"><span class="card-art">🎁<i>✧</i></span><span class="card-title">Just because</span><span class="card-meta">No occasion needed <b>↗</b></span></button>
+        <button class="category-card anniversary" data-category="anniversary"><span class="card-art">💐<i>♥</i></span><span class="card-title">Anniversary glow</span><span class="card-meta">Celebrate your story <b>↗</b></span></button>
+        <button class="category-card apology" data-category="apology"><span class="card-art">🕊️<i>✿</i></span><span class="card-title">A heartfelt sorry</span><span class="card-meta">Make space to reconnect <b>↗</b></span></button>
+      </div>
+    </div></section>
+    <section class="template-section section-pad"><div class="container"><div class="section-heading"><div><div class="eyebrow">A FEW PLACES TO START</div><h2>Little ideas, ready for <em>your person.</em></h2></div></div><div class="template-grid"><button class="template-card template-cake" data-category="birthday"><span>01 · BIRTHDAY</span><b>One more trip around the sun</b><small>A candle, a wish, and a note from you.</small><i>🎂</i></button><button class="template-card template-love" data-category="love"><span>02 · JUST FOR LOVE</span><b>My favorite kind of ordinary</b><small>Turn a small everyday feeling into a keepsake.</small><i>💌</i></button><button class="template-card template-friend" data-category="friend"><span>03 · BEST FRIEND</span><b>Our very own scrapbook</b><small>Photos and a message for your partner in chaos.</small><i>📸</i></button></div></div></section>
+    <section class="how-section section-pad" id="how-it-works"><div class="container how-grid"><div class="how-copy"><div class="eyebrow">THOUGHTFUL, NOT COMPLICATED</div><h2>Your idea, their<br><em>favorite surprise.</em></h2><p>Make something personal in a few little steps. No design skills, no big occasion, no cost.</p><button class="button button-primary" data-start>Let's make one <span>→</span></button></div><div class="steps"><article class="step"><span class="step-number">01</span><div><h3>Pick a feeling</h3><p>Birthday, friendship, love, or a simple “thinking of you.”</p></div><span class="step-icon">🌷</span></article><article class="step"><span class="step-number">02</span><div><h3>Add your little details</h3><p>Names, a personal note, and the memories you want to share.</p></div><span class="step-icon">✍️</span></article><article class="step"><span class="step-number">03</span><div><h3>Send a little joy</h3><p>Preview your surprise and share it with someone special.</p></div><span class="step-icon">💝</span></article></div></div></section>
+    <section class="why-section section-pad"><div class="container"><div class="why-intro"><div class="eyebrow">THE LITTLE THINGS MATTER</div><h2>Made for the people<br><em>who make your days.</em></h2></div><div class="why-grid"><article><span>♡</span><h3>Free, always</h3><p>Every theme and creation tool is ready to use. No checkout screen, ever.</p></article><article><span>✿</span><h3>Thoughtful by design</h3><p>Your words and photos take the center stage. The pretty bits are just a little frame.</p></article><article><span>↗</span><h3>Easy to send</h3><p>Preview first, then share a hosted link when online sharing is set up.</p></article></div></div></section>
+    <section class="closing container"><div class="closing-spark">✦</div><p>Some things are better when they're personal.</p><h2>Make someone's day<br><em>a little brighter.</em></h2><button class="button button-dark" data-start>Create your moment <span>→</span></button></section>
+  </main>
+  <section class="policy-section" id="privacy"><div class="container"><h2>A small note about privacy</h2><p>Your creations are saved in this browser by default. If the creator sets up online sharing, the details and photos they add are stored in their connected Moments database and are visible to anyone with the surprise link. Avoid adding private information you would not want the recipient to see.</p></div></section>
+  <section class="policy-section terms-section" id="terms"><div class="container"><h2>Using Moments</h2><p>Moments is free to use. Please share only words and photos you have permission to use, and keep your creator browser session if you want to edit an anonymously owned online surprise later.</p></div></section>
+  <section class="policy-section" id="contact"><div class="container"><h2>Contact</h2><p>This project does not have a public support inbox yet.</p></div></section>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">J</span><span>moments<span class="brand-dot">.</span></span></a><span>A little joy, made by you · with love, <span class="author-signature">Sahil Raj</span> <span aria-hidden="true">♡</span> · © <span id="year"></span></span><div><a href="#how-it-works">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a></div></div></footer>
+  <div class="modal-backdrop" id="creatorModal" aria-hidden="true"><section class="creator-modal" role="dialog" aria-modal="true" aria-labelledby="wizardTitle"><aside class="wizard-aside"><a class="brand wizard-brand" href="#home"><span class="brand-mark">J</span><span>moments<span class="brand-dot">.</span></span></a><div class="wizard-aside-copy"><div class="wizard-label"><span class="wizard-category-icon" id="wizardCategoryIcon">✿</span><span id="stepLabel">STEP 1 OF 8</span></div><div class="wizard-step-count"><span id="stepNumber">01</span><small>/ 08</small></div><h2 id="wizardTitle">What are we celebrating?</h2><p id="wizardHint">Choose the feeling that fits your person.</p></div><div class="wizard-decor" aria-hidden="true"><span>✧</span><span>♡</span><span>✿</span><span>✦</span></div><nav class="wizard-steps" id="wizardSteps" aria-label="Creation steps"><span data-wizard-step="1" class="active"><i>01</i>The feeling</span><span data-wizard-step="2"><i>02</i>The names</span><span data-wizard-step="3"><i>03</i>The look</span><span data-wizard-step="4"><i>04</i>Photo memories</span><span data-wizard-step="5"><i>05</i>Your words</span><span data-wizard-step="6"><i>06</i>Little details</span><span data-wizard-step="7"><i>07</i>Preview</span><span data-wizard-step="8"><i>08</i>Save your moment</span></nav><div class="wizard-aside-note">A thoughtful little thing, made by you <span>♡</span></div></aside><div class="wizard-main"><div class="wizard-topbar"><span class="wizard-top-note">YOUR LITTLE SURPRISE <span id="wizardProgressText">01 / 08</span></span><button class="close-modal" id="closeCreator" aria-label="Close creator">×</button></div><div class="progress"><span id="progressFill"></span></div><div id="wizardBody"></div><div class="wizard-footer"><button class="button button-quiet" id="backStep">← Back</button><span class="autosave-note">✿ Saved on this device</span><button class="button button-primary" id="nextStep">Continue <span>→</span></button></div></div></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="backend-config.js"></script>
+  <script src="backend.js"></script>
+  <script src="app.js"></script>
+</body></html>
